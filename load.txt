@@ -1,3 +1,3 @@
-text: Вітя лох
+text: Віталік лузерр
 close: Close
-color: green
+color: pink
